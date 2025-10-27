@@ -1,0 +1,11 @@
+__pycache__/
+
+# Virtual environment
+venv/
+
+# IDE
+.vscode/
+
+# Temporary data files
+detection_data.txt
+portrait_detection_stats.json

@@ -1,0 +1,1 @@
+{"class_id": 1, "class_name": "portrait", "confidence": 0.9968909621238708, "is_portrait": true, "probabilities": {"other": 0.003109033452346921, "portrait": 0.9968909621238708}, "timestamp": "2025-10-01T23:49:11.988270", "camera_id": 0}
