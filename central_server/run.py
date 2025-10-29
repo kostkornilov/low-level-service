@@ -2,8 +2,6 @@
 """
 Точка входа для центрального сервера
 """
-
-from loguru import logger
 from app import create_app
 app = create_app()
 

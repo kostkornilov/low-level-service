@@ -31,3 +31,7 @@ def return_st():
         return jsonify({"content": status}), 200
     except Exception as e:
         return jsonify({"error": str(e)}), 500
+
+@api_blueprint.get('/health')
+def health():
+    return {"status": "ok"}, 200

@@ -97,9 +97,9 @@ def main():
     logger.info("🎯 Запуск сервиса обнаружения портретов")
     
     # Настройки
-    MODEL_PATH = "app/model/final_model (1).pth"
+    MODEL_PATH = "app/model/final_model (2).pth"
     CAMERA_ID = 0
-    CENTRAL_SERVER_URL = " http://45.67.32.61:7000"  # URL центрального сервера
+    CENTRAL_SERVER_URL = "http://127.0.0.1:5000"  # URL центрального сервера
     DETECTION_INTERVAL = 3.0  # секунды
     
     # Создание сервиса
